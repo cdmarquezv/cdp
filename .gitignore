@@ -1,0 +1,18 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Datos generados: base SQLite y modelos entrenados (se recrean al arrancar)
+backend/data/
+
+# Secretos
+.env
+*.env
+!.env.example
+
+# Editor / sistema
+.DS_Store
+Thumbs.db
+.idea/
